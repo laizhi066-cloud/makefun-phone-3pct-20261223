@@ -1,4 +1,5 @@
 # A phone at 3% battery says its last words.
+# It guards the photo gallery to the very end.
 import os
 
 LINE = "Dying at 3% in a rideshare with 2% of your dignity: no, I will not show the driver your photo gallery."
